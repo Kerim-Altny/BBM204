@@ -1,0 +1,6 @@
+﻿   num_shuttle_corridors				= 1		
+   origin_point		=    (				11505					,    14024  )	
+ destination_point   =  (    1131     ,   5098  )  
+				average_shuttle_speed  = 277   
+					corridor_name   =					"Solar Transit Corridor" 
+		corridor_stations		=					(	1989			, 1076				)		(   7928					,			28    )			( 5123   ,			18379			)				(				16520     ,   7214			) ( 18632 ,   17937				)     (					11866     ,     15062  )	( 523		,	2750		)			

@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LaunchPlans>
+
+      <LaunchPlan>
+        <PlanName>Lunar Relay Deployment</PlanName>
+
+        <Operations>
+            <Operation>
+                <Code>0</Code>
+                <Label>Structural Core Assembly</Label>
+                <ExecutionTime>5</ExecutionTime>
+                <BlockedBy/>
+            </Operation>
+
+            <Operation>
+                <Code>1</Code>
+                <Label>Flight Computer Initialization</Label>
+                <ExecutionTime>4</ExecutionTime>
+                <BlockedBy>
+                    <RequiresOperation>0</RequiresOperation>
+                </BlockedBy>
+            </Operation>
+
+            <Operation>
+                <Code>2</Code>
+                <Label>Sensor Array Calibration</Label>
+                <ExecutionTime>2</ExecutionTime>
+                <BlockedBy>
+                    <RequiresOperation>1</RequiresOperation>
+                </BlockedBy>
+            </Operation>
+
+            <Operation>
+                <Code>3</Code>
+                <Label>Autonomous Navigation Integration</Label>
+                <ExecutionTime>1</ExecutionTime>
+                <BlockedBy>
+                    <RequiresOperation>2</RequiresOperation>
+                    <RequiresOperation>4</RequiresOperation>
+                </BlockedBy>
+            </Operation>
+
+            <Operation>
+                <Code>4</Code>
+                <Label>Deep Space Communication Setup</Label>
+                <ExecutionTime>4</ExecutionTime>
+                <BlockedBy>
+                    <RequiresOperation>0</RequiresOperation>
+                    <RequiresOperation>1</RequiresOperation>
+                </BlockedBy>
+            </Operation>
+
+            <Operation>
+                <Code>5</Code>
+                <Label>Final Launch Validation</Label>
+                <ExecutionTime>3</ExecutionTime>
+                <BlockedBy>
+                    <RequiresOperation>3</RequiresOperation>
+                    <RequiresOperation>4</RequiresOperation>
+                </BlockedBy>
+
+            </Operation>
+        </Operations>
+    </LaunchPlan>
+
+</LaunchPlans>
